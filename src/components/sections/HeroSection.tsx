@@ -70,9 +70,9 @@ export const HeroSection: React.FC = () => {
         </video>
       </div>
 
-      {/* Gradient overlays with increased opacity for better text contrast */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/60 to-black/95" />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-transparent to-black/50" />
+      {/* Gradient overlays adjusted for video visibility (~40-50%) */}
+      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-black/60" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-transparent to-black/30" />
 
       {/* Noise texture */}
       <div className="absolute inset-0 opacity-[0.03]"
@@ -103,16 +103,16 @@ export const HeroSection: React.FC = () => {
           <div className="w-8 h-px bg-gold" />
         </motion.div>
 
-        {/* Main title using elegant Cormorant Garamond Serif */}
-        <h1 ref={titleRef} className="font-display text-[clamp(3.5rem,8vw,8rem)] italic leading-[1.05] tracking-wide text-white overflow-hidden mb-6">
-          <div className="overflow-hidden mb-2">
-            <span className="word inline-block font-normal">L'art de la</span>
+        {/* Main title using clean sans-serif */}
+        <h1 ref={titleRef} className="font-sans text-[clamp(3.5rem,8vw,8rem)] font-bold uppercase leading-[1.05] tracking-tight text-white overflow-hidden mb-6">
+          <div className="overflow-hidden mb-1">
+            <span className="word inline-block">L'art de la</span>
           </div>
-          <div className="overflow-hidden mb-2">
-            <span className="word inline-block text-gold font-semibold">performance</span>
+          <div className="overflow-hidden mb-1">
+            <span className="word inline-block text-[#B8A369]">performance</span>
           </div>
           <div className="overflow-hidden">
-            <span className="word inline-block text-white/90 font-light">automobile.</span>
+            <span className="word inline-block text-white/90">automobile.</span>
           </div>
         </h1>
 
@@ -135,14 +135,13 @@ export const HeroSection: React.FC = () => {
         >
           <MagneticButton
             onClick={scrollToCatalogue}
-            className="px-10 py-5 bg-gold text-black font-semibold text-sm tracking-widest rounded-lg uppercase hover:bg-amber-400 transition-all duration-300 hover:shadow-[0_0_50px_rgba(201,168,76,0.6)] min-w-[240px]"
+            className="px-10 py-5 bg-[#B8A369] text-black font-semibold text-sm tracking-widest rounded-lg uppercase hover:bg-[#a3905c] transition-all duration-300 min-w-[240px]"
           >
             Découvrir le Catalogue
           </MagneticButton>
-
           <MagneticButton
             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="px-10 py-5 border-2 border-white/40 text-white font-medium text-sm tracking-widest rounded-lg uppercase hover:border-gold hover:text-gold transition-all duration-300 min-w-[240px] bg-black/30 backdrop-blur-sm"
+            className="px-10 py-5 bg-white/5 border border-white/20 text-white font-semibold text-sm tracking-widest rounded-lg uppercase backdrop-blur-sm hover:bg-white/10 hover:border-white/30 transition-all duration-300 min-w-[240px]"
           >
             Réserver un essai
           </MagneticButton>
