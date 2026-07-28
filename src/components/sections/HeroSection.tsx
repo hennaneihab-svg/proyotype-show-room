@@ -56,16 +56,19 @@ export const HeroSection: React.FC = () => {
 
   return (
     <section ref={sectionRef} className="relative h-screen w-full overflow-hidden flex items-center justify-center">
-      {/* Background image with parallax */}
-      <div
-        ref={bgRef}
-        className="absolute inset-0 scale-110"
-        style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1920&auto=format&fit=crop&q=85)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center 40%',
-        }}
-      />
+      {/* Background video with parallax */}
+      <div ref={bgRef} className="absolute inset-0 scale-110">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          poster="https://i.pinimg.com/control1/736x/f4/5d/a2/f45da2a7667fab8b30c9ff3a25697fcd.jpg"
+          className="w-full h-full object-cover"
+        >
+          <source src="https://v1.pinimg.com/videos/mc/720p/0f/00/4f/0f004f871582028403d70fcfdf437af0.mp4" type="video/mp4" />
+        </video>
+      </div>
 
       {/* Gradient overlays with increased opacity for better text contrast */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/60 to-black/95" />
