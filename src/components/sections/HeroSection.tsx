@@ -90,35 +90,34 @@ export const HeroSection: React.FC = () => {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 text-center max-w-6xl mx-auto px-6 pt-20">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 pt-20 flex flex-col items-start text-left mt-20">
         {/* Label */}
         <motion.div
-          className="flex items-center justify-center gap-3 mb-6"
+          className="flex items-center gap-3 mb-8"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
         >
-          <div className="w-8 h-px bg-gold" />
-          <span className="text-xs tracking-[0.6em] text-gold uppercase font-semibold">APEX MOTORS</span>
-          <div className="w-8 h-px bg-gold" />
+          <div className="w-12 h-px bg-[#B8A369]" />
+          <span className="text-xs tracking-[0.6em] text-[#B8A369] uppercase font-semibold">APEX MOTORS</span>
         </motion.div>
 
         {/* Main title using clean sans-serif */}
-        <h1 ref={titleRef} className="font-sans text-[clamp(3.5rem,8vw,8rem)] font-bold uppercase leading-[1.05] tracking-tight text-white overflow-hidden mb-6">
+        <h1 ref={titleRef} className="font-sans text-[clamp(3rem,7vw,7rem)] uppercase leading-[1.05] tracking-tight text-white overflow-hidden mb-6 max-w-5xl">
           <div className="overflow-hidden mb-1">
-            <span className="word inline-block">L'art de la</span>
+            <span className="word inline-block font-light">L'art de la</span>
           </div>
           <div className="overflow-hidden mb-1">
-            <span className="word inline-block text-[#B8A369]">performance</span>
+            <span className="word inline-block text-[#B8A369] font-bold">performance</span>
           </div>
           <div className="overflow-hidden">
-            <span className="word inline-block text-white/90">automobile.</span>
+            <span className="word inline-block font-light text-white/90">automobile.</span>
           </div>
         </h1>
 
         {/* Subtitle */}
         <motion.p
-          className="mt-8 text-lg md:text-xl text-white/70 max-w-2xl mx-auto leading-relaxed font-light tracking-wide"
+          className="mt-6 text-lg md:text-xl text-white/70 max-w-2xl leading-relaxed font-light tracking-wide"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.8 }}
@@ -128,7 +127,7 @@ export const HeroSection: React.FC = () => {
 
         {/* CTAs */}
         <motion.div
-          className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6"
+          className="mt-12 flex flex-col sm:flex-row items-center gap-6"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1 }}
