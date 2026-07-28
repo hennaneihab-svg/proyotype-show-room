@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -20,7 +20,7 @@ const PageTransition: React.FC<{ children: React.ReactNode }> = ({ children }) =
   </motion.div>
 );
 
-// Animated routes component (needs to be inside BrowserRouter)
+// Animated routes component (needs to be inside HashRouter)
 const AnimatedRoutes: React.FC = () => {
   const location = useLocation();
   useSmoothScroll();
@@ -53,7 +53,7 @@ const AnimatedRoutes: React.FC = () => {
                 <div className="text-center">
                   <p className="font-display text-8xl text-gold/20 mb-4">404</p>
                   <p className="font-display text-3xl text-white/40 mb-8">PAGE INTROUVABLE</p>
-                  <a href="/" className="text-gold hover:underline underline-offset-4 text-sm tracking-widest">
+                  <a href="#/" className="text-gold hover:underline underline-offset-4 text-sm tracking-widest">
                     ← Retour à l'accueil
                   </a>
                 </div>
@@ -68,7 +68,7 @@ const AnimatedRoutes: React.FC = () => {
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       {/* Custom cursor (desktop only) */}
       <div className="hidden md:block">
         <CustomCursor />
@@ -88,7 +88,7 @@ function App() {
       </main>
 
       <Footer />
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 

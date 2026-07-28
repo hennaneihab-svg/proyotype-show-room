@@ -1,6 +1,5 @@
 // ============================================================
-// APEX MOTORS — Mock Data
-// Easily replace with your own data or API calls
+// APEX MOTORS — Mock Data (Algérie / Premium & Import)
 // ============================================================
 
 export interface CarModel {
@@ -9,7 +8,7 @@ export interface CarModel {
   brand: string;
   category: 'SUV' | 'Berline' | 'Sport' | 'Coupé' | 'Cabriolet';
   fuel: 'Essence' | 'Hybride' | 'Électrique' | 'Diesel';
-  price: number;
+  price: number; // en Millions de Centimes (DZD) ou équivalent Euros
   priceDisplay: string;
   year: number;
   color: string;
@@ -65,25 +64,46 @@ export interface Testimonial {
 // ─── BRANDS ──────────────────────────────────────────────────
 export const brands: Brand[] = [
   {
+    id: 'renault',
+    name: 'Renault',
+    logo: 'RENAULT',
+    country: 'France',
+    tagline: 'Passion for life'
+  },
+  {
+    id: 'volkswagen',
+    name: 'Volkswagen',
+    logo: 'VW',
+    country: 'Allemagne',
+    tagline: 'Das Auto'
+  },
+  {
+    id: 'seat',
+    name: 'Seat',
+    logo: 'SEAT',
+    country: 'Espagne',
+    tagline: 'Technology to enjoy'
+  },
+  {
+    id: 'peugeot',
+    name: 'Peugeot',
+    logo: 'PEUGEOT',
+    country: 'France',
+    tagline: 'Motion & Emotion'
+  },
+  {
     id: 'bmw',
     name: 'BMW',
     logo: 'BMW',
     country: 'Allemagne',
-    tagline: 'Sheer Driving Pleasure'
+    tagline: 'Le plaisir de conduire'
   },
   {
-    id: 'mercedes',
-    name: 'Mercedes',
-    logo: 'MB',
-    country: 'Allemagne',
-    tagline: 'The Best or Nothing'
-  },
-  {
-    id: 'audi',
-    name: 'Audi',
-    logo: 'AUDI',
-    country: 'Allemagne',
-    tagline: 'Vorsprung durch Technik'
+    id: 'citroen',
+    name: 'Citroën',
+    logo: 'CITROEN',
+    country: 'France',
+    tagline: 'Inspired by you'
   },
   {
     id: 'porsche',
@@ -93,308 +113,230 @@ export const brands: Brand[] = [
     tagline: 'There is no substitute'
   },
   {
-    id: 'ferrari',
-    name: 'Ferrari',
-    logo: 'FERRARI',
-    country: 'Italie',
-    tagline: 'We are the competition'
-  },
-  {
-    id: 'lamborghini',
-    name: 'Lamborghini',
-    logo: 'LAMBO',
-    country: 'Italie',
-    tagline: 'Expect the unexpected'
-  },
-  {
-    id: 'maserati',
-    name: 'Maserati',
-    logo: 'MASERATI',
-    country: 'Italie',
-    tagline: 'Excellence through passion'
-  },
-  {
-    id: 'lexus',
-    name: 'Lexus',
-    logo: 'LEXUS',
-    country: 'Japon',
-    tagline: 'Experience amazing'
+    id: 'hyundai',
+    name: 'Hyundai',
+    logo: 'HYUNDAI',
+    country: 'Corée du Sud',
+    tagline: 'New Thinking. New Possibilities.'
   }
 ];
 
 // ─── CAR MODELS ──────────────────────────────────────────────
 export const carModels: CarModel[] = [
   {
-    id: 'bmw-m4-competition',
-    name: 'M4 Competition',
-    brand: 'BMW',
-    category: 'Sport',
-    fuel: 'Essence',
-    price: 95000,
-    priceDisplay: '95 000 €',
-    year: 2024,
-    color: '#1a1a2e',
-    images: [
-      'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1200&auto=format&fit=crop&q=80',
-    ],
-    thumbnail: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&auto=format&fit=crop&q=80',
-    specs: {
-      power: 510,
-      torque: 650,
-      zeroToHundred: 3.9,
-      topSpeed: 290,
-      consumption: 10.7,
-    },
-    description: 'La BMW M4 Competition incarne la perfection sportive avec son moteur S58 bi-turbo de 510 ch. Une expérience de conduite incomparable pour les amateurs de sensations fortes.',
-    features: ['Toit carbon', 'Sièges M Pro', 'Pack Carbon', 'Jantes 20"', 'Transmission M xDrive'],
-    available: true
-  },
-  {
-    id: 'mercedes-amg-gt63',
-    name: 'AMG GT 63 S',
-    brand: 'Mercedes',
-    category: 'Sport',
-    fuel: 'Hybride',
-    price: 175000,
-    priceDisplay: '175 000 €',
-    year: 2024,
-    color: '#2d2d2d',
-    images: [
-      'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1617914309185-9e54b3a1e872?w=1200&auto=format&fit=crop&q=80',
-    ],
-    thumbnail: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&auto=format&fit=crop&q=80',
-    specs: {
-      power: 816,
-      torque: 1430,
-      zeroToHundred: 2.8,
-      topSpeed: 316,
-      consumption: 8.9,
-    },
-    description: 'Le Mercedes-AMG GT 63 S E PERFORMANCE redéfinit les limites du possible. Son hybridation haute performance délivre 816 chevaux pour une accélération stupéfiante.',
-    features: ['AMG Aerodynamics', 'Céramique AMG', 'Pack Night Plus', 'Son AMG Performance', 'MBUX Hyperscreen'],
-    available: true
-  },
-  {
-    id: 'audi-rs6-avant',
-    name: 'RS6 Avant',
-    brand: 'Audi',
+    id: 'renault-clio-5',
+    name: 'Clio 5 E-Tech',
+    brand: 'Renault',
     category: 'Berline',
     fuel: 'Hybride',
-    price: 120000,
-    priceDisplay: '120 000 €',
-    year: 2024,
-    color: '#3a3a3a',
-    images: [
-      'https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1493238792000-8113da705763?w=1200&auto=format&fit=crop&q=80',
-    ],
-    thumbnail: 'https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=600&auto=format&fit=crop&q=80',
-    specs: {
-      power: 630,
-      torque: 850,
-      zeroToHundred: 3.4,
-      topSpeed: 305,
-      consumption: 11.6,
-    },
-    description: 'L\'Audi RS6 Avant est la berline familiale la plus extrême du marché. Puissance de 630 ch, look agressif et praticité d\'un break — une combinaison unique.',
-    features: ['Pack Carbon', 'Carrosserie Nardo Gray', 'Freins céramique', 'Quattro Sport', 'Head-up display'],
-    available: true
-  },
-  {
-    id: 'porsche-911-gt3',
-    name: '911 GT3 RS',
-    brand: 'Porsche',
-    category: 'Sport',
-    fuel: 'Essence',
-    price: 220000,
-    priceDisplay: '220 000 €',
+    price: 430, // 430 Millions DZD (environ 4.300.000 DA)
+    priceDisplay: '430 Millions DA',
     year: 2024,
     color: '#ff6600',
     images: [
-      'https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1611566026373-c6c8da0ea861?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1200&auto=format&fit=crop&q=80'
     ],
-    thumbnail: 'https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=600&auto=format&fit=crop&q=80',
+    thumbnail: 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=600&auto=format&fit=crop&q=80',
     specs: {
-      power: 525,
-      torque: 465,
-      zeroToHundred: 3.2,
-      topSpeed: 296,
-      consumption: 13.3,
+      power: 145,
+      torque: 205,
+      zeroToHundred: 9.3,
+      topSpeed: 180,
+      consumption: 4.2,
     },
-    description: 'La Porsche 911 GT3 RS est une arme de circuit homologuée pour la route. Son moteur 4.0L atmosphérique hurle jusqu\'à 9 000 tr/min pour une expérience sensorielle unique.',
-    features: ['Weissach Package', 'Aile Active', 'PDK 7 rapports', 'Carbon-Keramik', 'Chronographe Porsche'],
-    available: false
-  },
-  {
-    id: 'ferrari-sf90',
-    name: 'SF90 Stradale',
-    brand: 'Ferrari',
-    category: 'Sport',
-    fuel: 'Hybride',
-    price: 420000,
-    priceDisplay: '420 000 €',
-    year: 2024,
-    color: '#cc0000',
-    images: [
-      'https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1200&auto=format&fit=crop&q=80',
-    ],
-    thumbnail: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=600&auto=format&fit=crop&q=80',
-    specs: {
-      power: 1000,
-      torque: 800,
-      zeroToHundred: 2.5,
-      topSpeed: 340,
-      consumption: 8.1,
-    },
-    description: 'La Ferrari SF90 Stradale est le summum de la technologie Ferrari. 1 000 chevaux hybrides, propulsion intégrale électrique — une supercar qui redéfinit le possible.',
-    features: ['Pack Assetto Fiorano', 'Vitres Lexan', 'Aileron arrière actif', 'eManettino', 'Full carbon'],
+    description: 'La Renault Clio 5 E-Tech hybride est la citadine idéale pour les trajets urbains et routiers en Algérie. Moderne, économique et équipée des dernières technologies EasyLink.',
+    features: ['Cockpit numérique 9.3"', 'Caméra 360°', 'Projecteurs LED Pure Vision', 'Jantes alliage 17"', 'Aide au parking'],
     available: true
   },
   {
-    id: 'lamborghini-huracan',
-    name: 'Huracán EVO',
-    brand: 'Lamborghini',
-    category: 'Sport',
+    id: 'volkswagen-golf-8-r',
+    name: 'Golf 8 R-Line',
+    brand: 'Volkswagen',
+    category: 'Berline',
     fuel: 'Essence',
-    price: 240000,
-    priceDisplay: '240 000 €',
+    price: 760, // 760 Millions
+    priceDisplay: '760 Millions DA',
+    year: 2024,
+    color: '#002244',
+    images: [
+      'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=1200&auto=format&fit=crop&q=80'
+    ],
+    thumbnail: 'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=600&auto=format&fit=crop&q=80',
+    specs: {
+      power: 150,
+      torque: 250,
+      zeroToHundred: 8.5,
+      topSpeed: 224,
+      consumption: 5.7,
+    },
+    description: 'La Volkswagen Golf 8 dans sa finition R-Line est une référence absolue en Algérie. Look agressif, intérieur haut de gamme et motorisation 1.5 TSI efficace.',
+    features: ['Toit ouvrant panoramique', 'Digital Cockpit Pro', 'Projecteurs Matrix LED', 'Châssis sport', 'Sélection du profil de conduite'],
+    available: true
+  },
+  {
+    id: 'seat-ibiza-fr',
+    name: 'Ibiza FR',
+    brand: 'Seat',
+    category: 'Berline',
+    fuel: 'Essence',
+    price: 395, // 395 Millions
+    priceDisplay: '395 Millions DA',
+    year: 2023,
+    color: '#cc0000',
+    images: [
+      'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1502877338535-766e1452684a?w=1200&auto=format&fit=crop&q=80'
+    ],
+    thumbnail: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=600&auto=format&fit=crop&q=80',
+    specs: {
+      power: 110,
+      torque: 200,
+      zeroToHundred: 10.2,
+      topSpeed: 195,
+      consumption: 5.1,
+    },
+    description: 'L\'emblématique Seat Ibiza FR reste l\'un des véhicules les plus convoités par la jeunesse algérienne. Finition sportive FR, technologie Full LED et un comportement routier dynamique.',
+    features: ['Finition FR intérieure/extérieure', 'Écran tactile 9.2"', 'Sound System Beats', 'Jantes FR 18"', 'Modes de conduite'],
+    available: true
+  },
+  {
+    id: 'peugeot-208-gt',
+    name: '208 GT Line',
+    brand: 'Peugeot',
+    category: 'Berline',
+    fuel: 'Essence',
+    price: 410,
+    priceDisplay: '410 Millions DA',
     year: 2024,
     color: '#ffcc00',
     images: [
-      'https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1200&auto=format&fit=crop&q=80'
     ],
-    thumbnail: 'https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=600&auto=format&fit=crop&q=80',
+    thumbnail: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&auto=format&fit=crop&q=80',
     specs: {
-      power: 640,
-      torque: 600,
-      zeroToHundred: 2.9,
-      topSpeed: 325,
-      consumption: 14.9,
+      power: 130,
+      torque: 230,
+      zeroToHundred: 8.7,
+      topSpeed: 208,
+      consumption: 4.5,
     },
-    description: 'La Lamborghini Huracán EVO incarne l\'âme du taureau. Son V10 atmosphérique de 640 ch est une symphonie mécanique qui fait battre le cœur.',
-    features: ['LP 640-4', 'LDS dynamique arrière', 'LDVI', 'Freins ANC', 'Caméras périmétriques'],
+    description: 'Le design révolutionnaire du i-Cockpit 3D de la Peugeot 208 GT Line attire tous les regards. Idéal pour ceux qui recherchent un style fort et une conduite dynamique.',
+    features: ['Peugeot i-Cockpit 3D', 'Toit Black Diamond', 'Phares griffes LED', 'Sellerie Alcantara', 'Recharge smartphone induction'],
     available: true
   },
   {
-    id: 'mercedes-eqs',
-    name: 'EQS 580',
-    brand: 'Mercedes',
-    category: 'Berline',
-    fuel: 'Électrique',
-    price: 130000,
-    priceDisplay: '130 000 €',
-    year: 2024,
-    color: '#1a1a3e',
-    images: [
-      'https://images.unsplash.com/photo-1611016186353-9af58c69a533?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1620891549027-942fdc95d3f5?w=1200&auto=format&fit=crop&q=80',
-    ],
-    thumbnail: 'https://images.unsplash.com/photo-1611016186353-9af58c69a533?w=600&auto=format&fit=crop&q=80',
-    specs: {
-      power: 523,
-      torque: 855,
-      zeroToHundred: 4.3,
-      topSpeed: 210,
-      consumption: 0,
-      range: 780,
-    },
-    description: 'La Mercedes EQS 580 représente le futur du luxe automobile. Son MBUX Hyperscreen de 141 cm et son autonomie de 780 km définissent une nouvelle ère.',
-    features: ['MBUX Hyperscreen', 'Massage 4D', 'Burmester 4D', 'Pilotage automatique', 'Charge 200kW'],
-    available: true
-  },
-  {
-    id: 'bmw-x7-m',
-    name: 'X7 M60i',
+    id: 'bmw-118i-m',
+    name: 'Série 1 118i M Sport',
     brand: 'BMW',
-    category: 'SUV',
+    category: 'Sport',
     fuel: 'Essence',
-    price: 145000,
-    priceDisplay: '145 000 €',
+    price: 890,
+    priceDisplay: '890 Millions DA',
     year: 2024,
-    color: '#2c3e50',
+    color: '#0a0a0a',
     images: [
-      'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1200&auto=format&fit=crop&q=80'
     ],
-    thumbnail: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&auto=format&fit=crop&q=80',
+    thumbnail: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&auto=format&fit=crop&q=80',
     specs: {
-      power: 530,
-      torque: 750,
-      zeroToHundred: 4.7,
-      topSpeed: 250,
-      consumption: 13.8,
+      power: 136,
+      torque: 220,
+      zeroToHundred: 8.9,
+      topSpeed: 213,
+      consumption: 5.9,
     },
-    description: 'Le BMW X7 M60i est le SUV de luxe par excellence. 7 places, 530 chevaux et un intérieur digne des plus grandes berlines — la démesure au service du confort.',
-    features: ['Sky Lounge panoramique', 'Massage Shiatsu', 'Bowers & Wilkins', '4 zones climatisation', 'Affichage tête haute AR'],
+    description: 'La BMW Série 1 M Sport allie l\'agilité d\'une citadine premium à la sportivité légendaire de BMW. Une finition exclusive très appréciée pour l\'importation en Algérie.',
+    features: ['Pack aérodynamique M', 'Sièges Advanced pour pilote', 'BMW Live Cockpit Professional', 'Suspension DirectDrive', 'Projecteurs LED directionnels'],
     available: true
   },
   {
-    id: 'porsche-taycan-turbo',
-    name: 'Taycan Turbo S',
-    brand: 'Porsche',
+    id: 'citroen-c3-shine',
+    name: 'C3 Shine Pack',
+    brand: 'Citroën',
     category: 'Berline',
-    fuel: 'Électrique',
-    price: 190000,
-    priceDisplay: '190 000 €',
-    year: 2024,
-    color: '#f0f0f0',
+    fuel: 'Essence',
+    price: 345,
+    priceDisplay: '345 Millions DA',
+    year: 2023,
+    color: '#ffffff',
     images: [
       'https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1611566026373-c6c8da0ea861?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1620891549027-942fdc95d3f5?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1200&auto=format&fit=crop&q=80'
     ],
     thumbnail: 'https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=600&auto=format&fit=crop&q=80',
     specs: {
-      power: 761,
-      torque: 1050,
-      zeroToHundred: 2.8,
-      topSpeed: 260,
-      consumption: 0,
-      range: 630,
+      power: 110,
+      torque: 205,
+      zeroToHundred: 9.4,
+      topSpeed: 198,
+      consumption: 4.8,
     },
-    description: 'La Porsche Taycan Turbo S prouve qu\'électrique et sportif ne sont pas antinomiques. 761 ch, 0-100 en 2,8s — la berline électrique la plus performante du monde.',
-    features: ['Charge 270kW', 'Suspension PDCC Sport', 'Ceramic Brakes', 'Sport Chrono', 'Burmester 3D'],
+    description: 'La Citroën C3 se distingue par son confort exceptionnel grâce aux sièges Advanced Comfort. Pratique et robuste, elle convient parfaitement au réseau routier algérien.',
+    features: ['Sièges Advanced Comfort', 'Airbump® protecteurs', 'Navigation connectée 3D', 'Alerte franchissement de ligne', 'Caméra de recul'],
     available: true
   },
   {
-    id: 'audi-rs-etron-gt',
-    name: 'RS e-tron GT',
-    brand: 'Audi',
-    category: 'Coupé',
-    fuel: 'Électrique',
-    price: 165000,
-    priceDisplay: '165 000 €',
+    id: 'hyundai-tucson-nline',
+    name: 'Tucson N-Line',
+    brand: 'Hyundai',
+    category: 'SUV',
+    fuel: 'Diesel',
+    price: 920,
+    priceDisplay: '920 Millions DA',
     year: 2024,
-    color: '#4a0080',
+    color: '#4a4a4a',
     images: [
-      'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1493238792000-8113da705763?w=1200&auto=format&fit=crop&q=80',
-      'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=1200&auto=format&fit=crop&q=80'
     ],
-    thumbnail: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&auto=format&fit=crop&q=80',
+    thumbnail: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&auto=format&fit=crop&q=80',
     specs: {
-      power: 598,
-      torque: 830,
-      zeroToHundred: 3.3,
-      topSpeed: 250,
-      consumption: 0,
-      range: 598,
+      power: 150,
+      torque: 320,
+      zeroToHundred: 9.6,
+      topSpeed: 201,
+      consumption: 6.2,
     },
-    description: 'L\'Audi RS e-tron GT est un chef-d\'œuvre de design et de technologie. Ses lignes de coupé fastback dissimulent une berline électrique ultra-performante.',
-    features: ['Quattro électrique', 'Matrix LED', 'B&O Sound', 'Charge 270kW', 'Pneumatiques Pirelli P Zero'],
+    description: 'Le Hyundai Tucson N-Line redéfinit la présence sur route des SUV en Algérie avec sa calandre futuriste rétroéclairée et son design aux lignes acérées.',
+    features: ['Design exclusif N-Line', 'Écrans double 10.25"', 'Climatisation tri-zone', 'Hayon électrique intelligent', 'Assistance au maintien de voie'],
+    available: false
+  },
+  {
+    id: 'porsche-macan-gts',
+    name: 'Macan GTS',
+    brand: 'Porsche',
+    category: 'SUV',
+    fuel: 'Essence',
+    price: 2400,
+    priceDisplay: '2 400 Millions DA',
+    year: 2024,
+    color: '#ff4400',
+    images: [
+      'https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1611566026373-c6c8da0ea861?w=1200&auto=format&fit=crop&q=80'
+    ],
+    thumbnail: 'https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=600&auto=format&fit=crop&q=80',
+    specs: {
+      power: 440,
+      torque: 550,
+      zeroToHundred: 4.3,
+      topSpeed: 272,
+      consumption: 11.3,
+    },
+    description: 'Pour les amateurs de très haute performance, le Porsche Macan GTS offre les sensations d\'une sportive dans la carrosserie d\'un SUV polyvalent.',
+    features: ['Échappement sport', 'Suspension pneumatique activePASM', 'Pack Sport Chrono', 'Freins PSCB', 'Sièges GTS adaptatifs'],
     available: true
   }
 ];
@@ -403,63 +345,33 @@ export const carModels: CarModel[] = [
 export const testimonials: Testimonial[] = [
   {
     id: 't1',
-    name: 'Alexandre Dubois',
-    location: 'Paris, France',
+    name: 'Mohamed Benali',
+    location: 'Alger, Algérie',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
     rating: 5,
-    model: 'BMW M4 Competition',
-    text: 'Service exceptionnel chez APEX MOTORS. Dès l\'entrée, l\'accueil est d\'un niveau que je n\'avais jamais vu. Mon M4 a été livrée parfaitement préparée, avec une formation complète de 2 heures. Je recommande les yeux fermés.',
-    date: 'Janvier 2024'
-  },
-  {
-    id: 't2',
-    name: 'Sophie Laurent',
-    location: 'Lyon, France',
-    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
-    rating: 5,
-    model: 'Mercedes EQS 580',
-    text: 'J\'hésitais entre plusieurs concessionnaires et j\'ai finalement choisi APEX. La différence est flagrante : conseils personnalisés, transparence sur les prix, et un suivi après-vente impeccable. Ma EQS est parfaite.',
-    date: 'Février 2024'
-  },
-  {
-    id: 't3',
-    name: 'Marc Fontaine',
-    location: 'Monaco',
-    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80',
-    rating: 5,
-    model: 'Ferrari SF90 Stradale',
-    text: 'Acquérir une Ferrari est déjà un moment unique. Le faire avec APEX MOTORS le rend inoubliable. L\'équipe connaît parfaitement les modèles, les options, et traite chaque client comme si son véhicule était leur priorité absolue.',
+    model: 'Golf 8 R-Line',
+    text: 'Achat de ma Golf 8 R-Line via APEX MOTORS en importation directe. Le service a été extrêmement rapide et professionnel, dédouanement et formalités réglées sans problème !',
     date: 'Mars 2024'
   },
   {
-    id: 't4',
-    name: 'Isabelle Moreau',
-    location: 'Bordeaux, France',
-    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&auto=format&fit=crop&q=80',
+    id: 't2',
+    name: 'Yasmine Khelifi',
+    location: 'Oran, Algérie',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
     rating: 5,
-    model: 'Porsche Taycan Turbo S',
-    text: 'La transition vers l\'électrique avec la Taycan Turbo S : j\'avais des doutes, mais APEX m\'a guidée avec patience. Essai routier organisé, financement adapté, livraison à domicile. Un sans-faute total.',
+    model: 'Clio 5 E-Tech',
+    text: 'Très satisfaite de ma Clio 5 hybride. Une consommation dérisoire sur la route Oran-Alger. Accueil chaleureux au showroom.',
     date: 'Avril 2024'
   },
   {
-    id: 't5',
-    name: 'Thomas Renard',
-    location: 'Cannes, France',
-    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80',
+    id: 't3',
+    name: 'Karim Brahimi',
+    location: 'Constantine, Algérie',
+    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80',
     rating: 5,
-    model: 'Lamborghini Huracán EVO',
-    text: 'APEX MOTORS, c\'est une autre dimension. Le showroom est magnifique, les conseillers sont des passionnés, et le service conciergerie après l\'achat est un vrai plus. Ma Huracán est arrivée dans un état parfait.',
+    model: 'Ibiza FR',
+    text: 'Le meilleur endroit pour acheter son Ibiza FR. La voiture est magnifique, les conseillers connaissent parfaitement leur travail.',
     date: 'Mai 2024'
-  },
-  {
-    id: 't6',
-    name: 'Nathalie Chen',
-    location: 'Paris, France',
-    avatar: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&auto=format&fit=crop&q=80',
-    rating: 5,
-    model: 'Audi RS6 Avant',
-    text: 'Pour un premier achat premium, APEX a été irréprochable. Pas de pression, des conseils honnêtes, et une reprise de mon ancien véhicule à un prix plus que juste. L\'RS6 Avant est maintenant mon bureau mobile.',
-    date: 'Juin 2024'
   }
 ];
 
@@ -468,29 +380,29 @@ export const services = [
   {
     id: 'financing',
     icon: 'CreditCard',
-    title: 'Financement Sur-Mesure',
-    description: 'Solutions de crédit personnalisées, leasing et LOA adaptés à vos besoins. Réponse en 24h garantie.',
-    highlight: 'Taux à partir de 1,9%'
+    title: 'Facilités de Paiement',
+    description: 'Formules adaptées et conseils pour le financement de votre véhicule neuf ou d\'importation.',
+    highlight: 'Étude rapide'
   },
   {
     id: 'warranty',
     icon: 'Shield',
-    title: 'Garantie Premium',
-    description: 'Extension de garantie constructeur jusqu\'à 5 ans. Couverture totale pour votre tranquillité d\'esprit.',
-    highlight: 'Jusqu\'à 5 ans'
+    title: 'Garantie Importateur',
+    description: 'Tous nos véhicules d\'importation bénéficient d\'une garantie complète et d\'un suivi dans nos ateliers agréés.',
+    highlight: 'Jusqu\'à 3 ans'
   },
   {
     id: 'trade-in',
     icon: 'RefreshCw',
-    title: 'Reprise Estimée',
-    description: 'Estimation immédiate de votre véhicule par nos experts. Meilleur prix garanti ou remboursé.',
-    highlight: 'Estimation en 30 min'
+    title: 'Estimation de Reprise',
+    description: 'Nous reprenons votre ancien véhicule après expertise complète au meilleur prix du marché.',
+    highlight: 'Estimation en 1 heure'
   },
   {
     id: 'delivery',
     icon: 'Truck',
-    title: 'Livraison à Domicile',
-    description: 'Votre nouveau véhicule livré chez vous, partout en France et en Europe. Service white glove inclus.',
-    highlight: 'Toute la France'
+    title: 'Livraison 58 Wilayas',
+    description: 'Livraison sécurisée sur camion porte-voiture directement à votre domicile sur tout le territoire national.',
+    highlight: 'Toute l\'Algérie'
   }
 ];
