@@ -38,7 +38,7 @@ const CarCard: React.FC<{ car: CarModel; onClick: () => void }> = ({ car, onClic
     <motion.div
       ref={cardRef}
       className="group cursor-pointer tilt-card"
-      style={{ transformStyle: 'preserve-3d', transition: 'transform 0.15s ease' }}
+      style={{ transformStyle: 'preserve-3d', transition: 'transform 0.3s cubic-bezier(0.25, 1, 0.5, 1)' }}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       onClick={onClick}
@@ -47,77 +47,67 @@ const CarCard: React.FC<{ car: CarModel; onClick: () => void }> = ({ car, onClic
       viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
     >
-      <div className="relative overflow-hidden rounded-xl border border-white/8 bg-card h-full">
-        {/* Image */}
-        <div className="relative h-56 overflow-hidden">
-          <img
-            src={car.thumbnail}
-            alt={car.name}
-            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+      <div className="relative overflow-hidden rounded-xl border border-white/10 bg-card/90 h-full flex flex-col justify-between shadow-[0_15px_35px_rgba(0,0,0,0.6)] group-hover:shadow-[0_20px_40px_rgba(201,168,76,0.15)] group-hover:border-gold/30 transition-all duration-300">
+        <div>
+          {/* Image */}
+          <div className="relative h-56 overflow-hidden">
+            <img
+              src={car.thumbnail}
+              alt={car.name}
+              className="w-full h-full object-cover transition-transform duration-750 ease-out group-hover:scale-105"
+              loading="lazy"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent" />
 
-          {/* Availability badge */}
-          <div className={`absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-medium tracking-wider ${
-            car.available ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30' : 'bg-red-500/20 text-red-400 border border-red-500/30'
-          }`}>
-            {car.available ? 'Disponible' : 'Sur commande'}
-          </div>
-
-          {/* Brand badge */}
-          <div className="absolute top-3 left-3 px-2.5 py-1 bg-black/60 backdrop-blur-sm rounded-full text-xs text-white/70 border border-white/10">
-            {car.brand}
-          </div>
-        </div>
-
-        {/* Content */}
-        <div className="p-5">
-          <div className="flex items-start justify-between mb-3">
-            <div>
-              <h3 className="font-display text-xl tracking-wide text-white group-hover:text-gold transition-colors duration-300">
-                {car.name}
-              </h3>
-              <p className="text-xs text-white/40 mt-0.5 tracking-wider">{car.year} · {car.category}</p>
-            </div>
-            <div className="text-right">
-              <div className="font-bold text-gold text-lg">{car.priceDisplay}</div>
-            </div>
-          </div>
-
-          {/* Quick specs */}
-          <div className="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-white/5">
-            <div className="text-center">
-              <div className="text-sm font-bold text-white">{car.specs.power}</div>
-              <div className="text-xs text-white/30 mt-0.5">ch</div>
-            </div>
-            <div className="text-center border-x border-white/5">
-              <div className="text-sm font-bold text-white">{car.specs.zeroToHundred}s</div>
-              <div className="text-xs text-white/30 mt-0.5">0-100</div>
-            </div>
-            <div className="text-center">
-              <div className="text-sm font-bold text-white">{car.specs.topSpeed}</div>
-              <div className="text-xs text-white/30 mt-0.5">km/h max</div>
-            </div>
-          </div>
-
-          {/* Tags */}
-          <div className="flex gap-2 mt-4 flex-wrap">
-            <span className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs border ${
-              car.fuel === 'Électrique' ? 'border-blue-500/30 text-blue-400' :
-              car.fuel === 'Hybride' ? 'border-emerald-500/30 text-emerald-400' :
-              'border-white/10 text-white/40'
+            {/* Availability badge */}
+            <div className={`absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-semibold tracking-wider ${
+              car.available ? 'bg-emerald-500/25 text-emerald-300 border border-emerald-500/40' : 'bg-red-500/25 text-red-300 border border-red-500/40'
             }`}>
-              <Zap size={10} />
-              {car.fuel}
-            </span>
+              {car.available ? 'Disponible' : 'Sur commande'}
+            </div>
+
+            {/* Brand badge */}
+            <div className="absolute top-3 left-3 px-3 py-1 bg-black/80 backdrop-blur-md rounded-full text-xs font-medium text-white/90 border border-white/20">
+              {car.brand}
+            </div>
+          </div>
+
+          {/* Content */}
+          <div className="p-6">
+            <div className="flex items-start justify-between mb-4">
+              <div>
+                <h3 className="font-display text-2xl font-semibold tracking-wide text-white group-hover:text-gold transition-colors duration-300">
+                  {car.name}
+                </h3>
+                <p className="text-xs text-white/50 mt-1 tracking-wider">{car.year} · {car.category}</p>
+              </div>
+              <div className="text-right">
+                <div className="font-bold text-gold text-xl tracking-wide">{car.priceDisplay}</div>
+              </div>
+            </div>
+
+            {/* Quick specs */}
+            <div className="grid grid-cols-3 gap-2 mt-4 py-4 border-y border-white/5">
+              <div className="text-center">
+                <div className="text-sm font-bold text-white/90">{car.specs.power}</div>
+                <div className="text-xs text-white/40 mt-0.5 uppercase tracking-widest">ch</div>
+              </div>
+              <div className="text-center border-x border-white/5">
+                <div className="text-sm font-bold text-white/90">{car.specs.zeroToHundred}s</div>
+                <div className="text-xs text-white/40 mt-0.5 uppercase tracking-widest">0-100</div>
+              </div>
+              <div className="text-center">
+                <div className="text-sm font-bold text-white/90">{car.specs.topSpeed}</div>
+                <div className="text-xs text-white/40 mt-0.5 uppercase tracking-widest">km/h</div>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Hover overlay CTA */}
-        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 bg-black/20">
-          <div className="px-6 py-3 bg-gold text-black text-sm font-medium rounded-lg tracking-wider transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-            Voir Détails →
+        {/* Action Button CTA visible directly */}
+        <div className="p-6 pt-0 mt-auto">
+          <div className="w-full py-3 bg-white/5 border border-white/10 group-hover:bg-gold group-hover:text-black group-hover:border-gold text-white text-center text-xs tracking-widest font-semibold rounded-lg uppercase transition-all duration-300">
+            Découvrir ce modèle
           </div>
         </div>
       </div>

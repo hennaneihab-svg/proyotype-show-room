@@ -5,7 +5,7 @@ import { brands } from '../../data/mockData';
 const BrandLogoSVG: React.FC<{ name: string }> = ({ name }) => {
   return (
     <div className="flex items-center justify-center">
-      <span className="font-display text-2xl tracking-[0.2em] text-white/40 group-hover:text-gold transition-colors duration-500">
+      <span className="font-impact text-3xl tracking-[0.2em] text-white/40 group-hover:text-gold transition-colors duration-500">
         {name}
       </span>
     </div>

@@ -37,7 +37,8 @@ export default {
         silver: '#8B9BB4',
       },
       fontFamily: {
-        display: ['"Bebas Neue"', 'sans-serif'],
+        display: ['"Cormorant Garamond"', 'serif'],
+        impact: ['"Bebas Neue"', 'sans-serif'],
         body: ['"Inter"', 'sans-serif'],
         sans: ['"Inter"', 'sans-serif'],
       },

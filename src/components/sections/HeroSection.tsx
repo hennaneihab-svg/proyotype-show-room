@@ -61,15 +61,15 @@ export const HeroSection: React.FC = () => {
         ref={bgRef}
         className="absolute inset-0 scale-110"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&auto=format&fit=crop&q=85)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1920&auto=format&fit=crop&q=85)',
           backgroundSize: 'cover',
-          backgroundPosition: 'center 30%',
+          backgroundPosition: 'center 40%',
         }}
       />
 
-      {/* Gradient overlays */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/90" />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-black/40" />
+      {/* Gradient overlays with increased opacity for better text contrast */}
+      <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/60 to-black/95" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-transparent to-black/50" />
 
       {/* Noise texture */}
       <div className="absolute inset-0 opacity-[0.03]"
@@ -87,61 +87,61 @@ export const HeroSection: React.FC = () => {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 text-center max-w-6xl mx-auto px-6">
+      <div className="relative z-10 text-center max-w-6xl mx-auto px-6 pt-20">
         {/* Label */}
         <motion.div
-          className="flex items-center justify-center gap-3 mb-8"
+          className="flex items-center justify-center gap-3 mb-6"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
         >
           <div className="w-8 h-px bg-gold" />
-          <span className="text-xs tracking-[0.5em] text-gold uppercase font-medium">Showroom Premium</span>
+          <span className="text-xs tracking-[0.6em] text-gold uppercase font-semibold">APEX MOTORS</span>
           <div className="w-8 h-px bg-gold" />
         </motion.div>
 
-        {/* Main title */}
-        <h1 ref={titleRef} className="font-display text-[clamp(3.5rem,10vw,9rem)] leading-none tracking-[0.05em] text-white overflow-hidden">
+        {/* Main title using elegant Cormorant Garamond Serif */}
+        <h1 ref={titleRef} className="font-display text-[clamp(3.5rem,8vw,8rem)] italic leading-[1.05] tracking-wide text-white overflow-hidden mb-6">
           <div className="overflow-hidden mb-2">
-            <span className="word inline-block">L'EXCELLENCE</span>
+            <span className="word inline-block font-normal">L'art de la</span>
           </div>
           <div className="overflow-hidden mb-2">
-            <span className="word inline-block text-gold-gradient">AUTOMOBILE</span>
+            <span className="word inline-block text-gold font-semibold">performance</span>
           </div>
           <div className="overflow-hidden">
-            <span className="word inline-block text-white/20">REDÉFINIE</span>
+            <span className="word inline-block text-white/90 font-light">automobile.</span>
           </div>
         </h1>
 
         {/* Subtitle */}
         <motion.p
-          className="mt-8 text-lg text-white/50 max-w-xl mx-auto leading-relaxed font-light tracking-wide"
+          className="mt-8 text-lg md:text-xl text-white/70 max-w-2xl mx-auto leading-relaxed font-light tracking-wide"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.8 }}
         >
-          Découvrez notre collection exclusive de véhicules d'exception. BMW, Mercedes, Ferrari, Lamborghini — l'élite automobile à votre portée.
+          Découvrez notre collection exclusive de véhicules d'exception. Renault, Volkswagen, Seat, Peugeot, BMW et Porsche — l'élite de la route à votre portée en Algérie.
         </motion.p>
 
         {/* CTAs */}
         <motion.div
-          className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4"
+          className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1 }}
         >
           <MagneticButton
             onClick={scrollToCatalogue}
-            className="px-8 py-4 bg-gold text-black font-medium text-sm tracking-widest rounded-lg uppercase hover:bg-amber-400 transition-all duration-300 hover:shadow-[0_0_40px_rgba(201,168,76,0.5)] min-w-[200px]"
+            className="px-10 py-5 bg-gold text-black font-semibold text-sm tracking-widest rounded-lg uppercase hover:bg-amber-400 transition-all duration-300 hover:shadow-[0_0_50px_rgba(201,168,76,0.6)] min-w-[240px]"
           >
-            Voir le Catalogue
+            Découvrir le Catalogue
           </MagneticButton>
 
           <MagneticButton
             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="px-8 py-4 border border-white/20 text-white text-sm tracking-widest rounded-lg uppercase hover:border-gold hover:text-gold transition-all duration-300 min-w-[200px]"
+            className="px-10 py-5 border-2 border-white/40 text-white font-medium text-sm tracking-widest rounded-lg uppercase hover:border-gold hover:text-gold transition-all duration-300 min-w-[240px] bg-black/30 backdrop-blur-sm"
           >
-            Prendre RDV
+            Réserver un essai
           </MagneticButton>
         </motion.div>
 
